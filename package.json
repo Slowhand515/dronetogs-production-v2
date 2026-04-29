@@ -1,0 +1,8 @@
+{
+  "name": "dronetogs-production-optimized",
+  "version": "2.1.0",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.18.3" },
+  "engines": { "node": "20.x" }
+}
